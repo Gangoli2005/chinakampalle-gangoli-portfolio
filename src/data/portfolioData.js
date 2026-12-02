@@ -103,34 +103,15 @@ export const softSkillsList = [
 
 export const projects = [
   {
-    id: "sales-performance-dashboard",
+    id: "ecommerce-orders-report",
     number: "01",
     badge: "🚀 Flagship Project",
-    title: "Sales Performance & Customer Insights Dashboard",
-    description: "Built interactive dashboards to analyze multi-channel sales performance, track key metrics, and uncover actionable customer insights.",
-    techTags: ["Power BI", "MySQL", "Advanced Excel"],
-    links: { github: "https://github.com/Gangoli2005", demo: "" },
+    title: "E-Commerce Orders Report & Quick-Commerce Delivery Analytics",
+    description:
+      "End-to-end operational, financial, and SLA performance analysis of 1,200 hyperlocal quick-commerce orders across 6 Indian metro cities (24 dark stores, 23 zones). Combines a multi-tab Excel KPI and pivot model (₹13.87L Net Revenue, ₹3.01L Gross Profit, 54.4% SLA compliance) with a 2-page interactive Power BI dashboard.",
+    techTags: ["Power BI", "Advanced Excel", "Pivot Tables", "KPI Modeling", "Data Visualization"],
+    links: { github: "https://github.com/Gangoli2005/ECOMMERCE-ORDERS-REPORT", demo: "" },
     isFlagship: true,
-  },
-  {
-    id: "ecommerce-customer-segmentation",
-    number: "02",
-    badge: null,
-    title: "E-Commerce Customer Segmentation & Churn Analysis",
-    description: "Segmented customers and evaluated churn risk using statistical distributions to optimize retention strategies.",
-    techTags: ["Python", "Pandas", "Seaborn", "Tableau", "SQL"],
-    links: { github: "https://github.com/Gangoli2005", demo: "" },
-    isFlagship: false,
-  },
-  {
-    id: "healthcare-operations-dashboard",
-    number: "03",
-    badge: null,
-    title: "Healthcare Operations & Patient Wait-Time Optimization Dashboard",
-    description: "Analyzed clinical operations, patient flow patterns, and resource allocation to optimize hospital wait times.",
-    techTags: ["MySQL", "Tableau", "Advanced Excel", "Python"],
-    links: { github: "https://github.com/Gangoli2005", demo: "" },
-    isFlagship: false,
   },
 ];
 
